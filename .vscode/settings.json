@@ -1,0 +1,8 @@
+{
+  "cSpell.showAutocompleteDirectiveSuggestions": true,
+  "js/ts.suggest.enabled": true,
+  "tailwindCSS.suggestions": false,
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.inlineSuggest.edits.allowCodeShifting": "never",
+  "python.terminal.useEnvFile": true
+}
