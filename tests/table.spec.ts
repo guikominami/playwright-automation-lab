@@ -8,5 +8,5 @@ test("validate table", { tag: "@regression" }, async ({ page }) => {
 
   await expect(page.getByRole("columnheader")).toHaveCount(7);
 
-  await expect(page.getByText("row")).toHaveCount(11);
+  await expect(page.getByRole("row")).toHaveCount(11);
 });
