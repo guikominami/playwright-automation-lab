@@ -6,3 +6,4 @@ playwright/.auth/
 .env
 .env.*
 !.env.example
+/docs
