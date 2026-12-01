@@ -1,8 +1,10 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./fixtures/base.fixtures";
+import { navigateTo } from "./support/flow";
 
 test.describe("Dynamic loading testes", { tag: "@regression" }, () => {
   test("wait for dynamic loading elements", async ({ page }) => {
-    await page.goto("/dynamic_loading/2");
+    await navigateTo(page, "/dynamic_loading/2");
 
     const helloMessage = page.getByText("Hello World!");
     await expect(helloMessage).toHaveCount(0);
@@ -15,7 +17,7 @@ test.describe("Dynamic loading testes", { tag: "@regression" }, () => {
   });
 
   test("await loading elements with hidden object", async ({ page }) => {
-    await page.goto("/dynamic_loading/1");
+    await navigateTo(page, "/dynamic_loading/1");
 
     const helloMessage = page.getByText("Hello World");
 

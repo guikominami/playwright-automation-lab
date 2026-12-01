@@ -1,9 +1,10 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
 import {
   loginNegativeScenariosData,
   loginPositiveScenariosData,
 } from "./data/login.data";
-import { login, verifyLogin } from "./support/flow";
+import { test } from "./fixtures/base.fixtures";
+import { login, verifyLogin } from "./support/login";
 
 test(
   "login successful",

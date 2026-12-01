@@ -1,7 +1,9 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./fixtures/base.fixtures";
+import { navigateTo } from "./support/flow";
 
 test("validate table", { tag: "@regression" }, async ({ page }) => {
-  await page.goto("/challenging_dom");
+  await navigateTo(page, "/challenging_dom");
   const tabela = page.getByRole("table");
 
   await expect(tabela).toBeVisible();

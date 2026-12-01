@@ -1,7 +1,10 @@
-import { expect, test } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./fixtures/base.fixtures";
+
+import { navigateTo } from "./support/flow";
 
 test.beforeEach(async ({ page }) => {
-  await page.goto("add_remove_elements/");
+  await navigateTo(page, "add_remove_elements/");
 });
 
 test(

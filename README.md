@@ -80,3 +80,31 @@ Automated tests are executed through GitHub Actions, with test reports available
 Test automation is not only about executing tests. It is about building reliable feedback mechanisms that support engineering decisions, reduce risk and optimize resource consumption.
 
 This project is continuously evolving through practical experiments, technical investigations and incremental improvements.
+
+![Playwright Tests](https://github.com/guikominami/playwright-automation-lab/actions/workflows/playwright.yml/badge.svg)
+
+## Network Monitoring & Structured Reporting
+
+The framework includes an automated network monitoring mechanism integrated into Playwright's custom fixtures.
+
+### Features
+
+- HTTP status validation during page navigation.
+- Automatic monitoring of HTTP responses.
+- Classification of HTTP 4xx responses as warnings and 5xx responses as errors.
+- Structured network issue collection using TypeScript.
+- Test-level data isolation through custom fixtures.
+- JSON attachments integrated into Playwright HTML reports.
+- Diagnostic evidence collection for both passed and failed tests.
+- Fault injection using Playwright's request interception.
+- Data-driven tests to validate the monitoring mechanism itself.
+
+### Purpose
+
+This implementation improves failure investigation by providing structured network evidence, reducing the effort required to analyze test failures in CI/CD environments.
+
+It also establishes a foundation for future AI-assisted failure analysis.
+
+### Current limitations
+
+The monitoring mechanism captures HTTP error responses but does not yet cover transport-level failures, such as DNS errors or connection failures. Network evidence supports failure investigation but does not automatically determine the root cause.
